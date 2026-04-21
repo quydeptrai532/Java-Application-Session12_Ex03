@@ -1,0 +1,8 @@
+Phần 1 - Phân tích: Lợi ích của việc sử dụng application.properties
+Việc chuyển các thông số cấu hình từ mã nguồn (hard-code) ra file application.properties mang lại các lợi ích cốt lõi sau:
+
+Tránh phải biên dịch lại mã nguồn (Recompile): Khi cấu hình nằm trong file text bên ngoài, bạn có thể dễ dàng thay đổi tên bệnh viện hay số hotline và khởi động lại ứng dụng. Nếu để trong code Java, bất kỳ thay đổi nào cũng đòi hỏi phải build và compile lại toàn bộ dự án.
+
+Quản lý cấu hình tập trung: Các thông số quan trọng (thông tin đơn vị, database IP, port...) được gom lại một nơi duy nhất. Lập trình viên không phải đi "săn lùng" từng dòng code rải rác ở hàng chục file khác nhau để sửa chữa.
+
+Tính linh hoạt theo môi trường triển khai: Cho phép ứng dụng nạp các giá trị khác nhau tùy thuộc vào môi trường (Dev, Test, Production) mà không làm ảnh hưởng đến logic code cốt lõi.
